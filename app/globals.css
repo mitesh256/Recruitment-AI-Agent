@@ -28,25 +28,45 @@ body {
 
 @import "tailwindcss";
 
-/* Configure theme using CSS custom properties */
+/* Configure Warm Minimalist theme using CSS custom properties */
 @theme {
-  --color-primary-50: #eff6ff;
-  --color-primary-500: #3b82f6;
-  --color-primary-600: #2563eb;
-  --color-primary-700: #1d4ed8;
-  --color-primary-900: #1e3a8a;
+  /* Warm Minimalist Primary Colors */
+  --color-primary-50: #f8fafc;   /* Very light off-white */
+  --color-primary-100: #f1f5f9;  /* Off-white (Secondary) */
+  --color-primary-200: #e2e8f0;  /* Light gray */
+  --color-primary-300: #cbd5e1;  /* Medium-light gray */
+  --color-primary-400: #94a3b8;  /* Light supporting gray */
+  --color-primary-500: #6b7280;  /* Supporting gray */
+  --color-primary-600: #475569;  /* Darker supporting */
+  --color-primary-700: #334155;  /* Dark gray */
+  --color-primary-800: #1e293b;  /* Very dark navy */
+  --color-primary-900: #0f172a;  /* Dark Navy (Primary) */
   
-  --color-gray-50: #f9fafb;
-  --color-gray-100: #f3f4f6;
-  --color-gray-200: #e5e7eb;
-  --color-gray-300: #d1d5db;
-  --color-gray-400: #9ca3af;
-  --color-gray-500: #6b7280;
-  --color-gray-600: #4b5563;
-  --color-gray-700: #374151;
-  --color-gray-800: #1f2937;
-  --color-gray-900: #111827;
+  /* Warm Accent Colors (Amber) */
+  --color-accent-50: #fffbeb;
+  --color-accent-100: #fef3c7;
+  --color-accent-200: #fde68a;
+  --color-accent-300: #fcd34d;
+  --color-accent-400: #fbbf24;
+  --color-accent-500: #f59e0b;   /* Main Amber Accent */
+  --color-accent-600: #d97706;
+  --color-accent-700: #b45309;
+  --color-accent-800: #92400e;
+  --color-accent-900: #78350f;
   
+  /* Gray scale matching warm minimalist */
+  --color-gray-50: #f8fafc;
+  --color-gray-100: #f1f5f9;     /* Off-white */
+  --color-gray-200: #e2e8f0;
+  --color-gray-300: #cbd5e1;
+  --color-gray-400: #94a3b8;
+  --color-gray-500: #6b7280;     /* Supporting gray */
+  --color-gray-600: #475569;
+  --color-gray-700: #334155;
+  --color-gray-800: #1e293b;
+  --color-gray-900: #0f172a;     /* Dark Navy */
+  
+  /* Keep typography */
   --font-family-sans: ui-sans-serif, system-ui, sans-serif;
   --font-family-mono: ui-monospace, monospace;
 }
@@ -57,8 +77,8 @@ html {
 }
 
 body {
-  background-color: rgb(249 250 251);
-  color: rgb(17 24 39);
+  background-color: #f1f5f9;  /* Off-white background */
+  color: #0f172a;             /* Dark Navy text */
   font-family: var(--font-family-sans);
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
@@ -66,13 +86,13 @@ body {
 
 /* Dark mode styles */
 .dark body {
-  background-color: rgb(17 24 39);
-  color: rgb(249 250 251);
+  background-color: #0f172a;  /* Dark Navy background */
+  color: #f1f5f9;             /* Off-white text */
 }
 
-/* Custom component styles */
+/* Custom component styles - Updated for Warm Minimalist */
 .btn-primary {
-  background-color: var(--color-primary-600);
+  background-color: #f59e0b;  /* Amber accent */
   color: white;
   padding: 0.75rem 1.5rem;
   border-radius: 0.5rem;
@@ -81,7 +101,20 @@ body {
 }
 
 .btn-primary:hover {
-  background-color: var(--color-primary-700);
+  background-color: #d97706;  /* Darker amber on hover */
+}
+
+.btn-secondary {
+  background-color: #6b7280;  /* Supporting gray */
+  color: white;
+  padding: 0.75rem 1.5rem;
+  border-radius: 0.5rem;
+  font-weight: 600;
+  transition: background-color 0.2s ease;
+}
+
+.btn-secondary:hover {
+  background-color: #475569;  /* Darker gray on hover */
 }
 
 /* Custom animations */
@@ -141,6 +174,44 @@ body {
   }
 }
 
+@keyframes amberGlow {
+  0%, 100% {
+    box-shadow: 0 0 5px #f59e0b40;
+  }
+  50% {
+    box-shadow: 0 0 20px #f59e0b60, 0 0 30px #f59e0b40;
+  }
+}
+
+@keyframes blob {
+  0% {
+    transform: translate(0px, 0px) scale(1);
+  }
+  33% {
+    transform: translate(30px, -50px) scale(1.1);
+  }
+  66% {
+    transform: translate(-20px, 20px) scale(0.9);
+  }
+  100% {
+    transform: translate(0px, 0px) scale(1);
+  }
+}
+
+.animate-blob {
+  animation: blob 7s infinite;
+}
+
+.animation-delay-2000 {
+  animation-delay: 2s;
+}
+
+.animation-delay-4000 {
+  animation-delay: 4s;
+}
+
+
+
 /* Custom utility classes */
 .animate-fadeIn {
   animation: fadeIn 0.5s ease-out;
@@ -162,9 +233,83 @@ body {
   animation: scaleIn 0.15s ease-out;
 }
 
+.animate-amber-glow {
+  animation: amberGlow 2s ease-in-out infinite;
+}
+
+/* Warm Minimalist utility classes */
+.bg-warm-primary { background-color: #0f172a; }
+.bg-warm-secondary { background-color: #f1f5f9; }
+.bg-warm-accent { background-color: #f59e0b; }
+.bg-warm-supporting { background-color: #6b7280; }
+
+.text-warm-primary { color: #0f172a; }
+.text-warm-secondary { color: #f1f5f9; }
+.text-warm-accent { color: #f59e0b; }
+.text-warm-supporting { color: #6b7280; }
+
+.border-warm-primary { border-color: #0f172a; }
+.border-warm-accent { border-color: #f59e0b; }
+.border-warm-supporting { border-color: #6b7280; }
+
+/* Focus styles with amber accent */
+*:focus-visible {
+  outline: 2px solid #f59e0b;
+  outline-offset: 2px;
+}
+
+/* Custom scrollbar with warm colors */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f1f5f9;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #6b7280;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #f59e0b;
+}
+
 /* Smooth transitions */
 * {
   transition-property: color, background-color, border-color, text-decoration-color, fill, stroke, opacity, box-shadow, transform, filter, backdrop-filter;
   transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
   transition-duration: 150ms;
+}
+
+/* Selection colors */
+::selection {
+  background-color: #f59e0b;
+  color: white;
+}
+
+::-moz-selection {
+  background-color: #f59e0b;
+  color: white;
+}
+
+/* Form elements with warm styling */
+input:focus, 
+textarea:focus, 
+select:focus {
+  border-color: #f59e0b;
+  box-shadow: 0 0 0 3px #f59e0b40;
+}
+
+/* Card and container styles */
+.card-warm {
+  background-color: #f1f5f9;
+  border: 1px solid #e2e8f0;
+  box-shadow: 0 1px 3px #0f172a10;
+}
+
+.card-warm:hover {
+  box-shadow: 0 4px 12px #0f172a15;
+  border-color: #f59e0b;
 }

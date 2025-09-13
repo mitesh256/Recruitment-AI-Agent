@@ -111,112 +111,209 @@
 
 // app/page.tsx
 // app/page.tsx
+
+
+
+
+
+// export default function HomePage() {
+//   return (
+//     <div className="min-h-screen bg-gradient-to-br from-blue-50 via-white to-indigo-50">
+//       <div className="container mx-auto px-4 py-16">
+//         <div className="max-w-4xl mx-auto text-center">
+          
+//           {/* AI Icon */}
+//           <div className="mx-auto w-20 h-20 bg-gradient-to-r from-blue-500 to-indigo-600 rounded-full flex items-center justify-center mb-8 shadow-lg animate-bounce-gentle">
+//             <span className="text-3xl">🤖</span>
+//           </div>
+
+//           {/* Main Heading */}
+//           <h1 className="text-5xl md:text-6xl font-bold text-gray-900 mb-6 animate-fadeIn">
+//             AI Recruitment Agent
+//           </h1>
+          
+//           <p className="text-xl md:text-2xl text-gray-600 mb-8 animate-slideUp">
+//             Smart, Fair, Collaborative Hiring
+//           </p>
+          
+//           <p className="text-lg text-gray-700 mb-12 max-w-2xl mx-auto">
+//             Transform your recruitment with ethical AI that eliminates bias while enhancing both recruiter and candidate experience.
+//           </p>
+
+//           {/* Main Action Buttons */}
+//           <div className="space-y-4 mb-16">
+//             <a 
+//               href="/register"
+//               className="block w-full max-w-md mx-auto py-4 px-8 bg-gradient-to-r from-blue-600 to-indigo-600 hover:from-blue-700 hover:to-indigo-700 text-white font-semibold rounded-lg transition-all duration-200 transform hover:scale-105 shadow-lg hover:shadow-xl"
+//             >
+//               🚀 Create Account
+//             </a>
+            
+//             <a 
+//               href="/register"
+//               className="block w-full max-w-md mx-auto py-4 px-8 border-2 border-blue-500 text-blue-600 hover:bg-blue-50 font-semibold rounded-lg transition-all duration-200 transform hover:scale-105"
+//             >
+//               📝 Sign Up Now
+//             </a>
+//           </div>
+
+//           {/* Already have account */}
+//           <div className="mb-16">
+//             <p className="text-gray-600 mb-4">Already have an account?</p>
+//             <a 
+//               href="/login"
+//               className="inline-flex items-center py-3 px-6 text-blue-600 hover:text-blue-800 font-medium transition-colors border-b border-transparent hover:border-blue-600"
+//             >
+//               🔑 Sign In Here
+//             </a>
+//           </div>
+
+//           {/* Key Features - Simple Icons */}
+//           <div className="grid md:grid-cols-3 gap-8 mb-16">
+//             <div className="bg-white rounded-xl p-6 shadow-md hover:shadow-lg transition-shadow">
+//               <div className="text-4xl mb-4">⚖️</div>
+//               <h3 className="text-xl font-semibold text-gray-900 mb-2">Bias-Free</h3>
+//               <p className="text-gray-600">Eliminate unconscious bias in hiring decisions</p>
+//             </div>
+            
+//             <div className="bg-white rounded-xl p-6 shadow-md hover:shadow-lg transition-shadow">
+//               <div className="text-4xl mb-4">🤝</div>
+//               <h3 className="text-xl font-semibold text-gray-900 mb-2">Human-AI</h3>
+//               <p className="text-gray-600">AI assists, humans decide - perfect balance</p>
+//             </div>
+            
+//             <div className="bg-white rounded-xl p-6 shadow-md hover:shadow-lg transition-shadow">
+//               <div className="text-4xl mb-4">📈</div>
+//               <h3 className="text-xl font-semibold text-gray-900 mb-2">50% Faster</h3>
+//               <p className="text-gray-600">Reduce time-to-hire significantly</p>
+//             </div>
+//           </div>
+
+//           {/* Bottom CTA */}
+//           <div className="bg-white rounded-2xl p-8 shadow-xl">
+//             <h2 className="text-2xl font-bold text-gray-900 mb-4">
+//               Ready to Get Started?
+//             </h2>
+//             <p className="text-gray-600 mb-6">
+//               Join thousands of companies using ethical AI for fair hiring
+//             </p>
+            
+//             <div className="flex flex-col sm:flex-row gap-4 justify-center">
+//               <a 
+//                 href="/register"
+//                 className="inline-flex items-center justify-center py-3 px-8 bg-gradient-to-r from-green-500 to-blue-500 hover:from-green-600 hover:to-blue-600 text-white font-semibold rounded-lg transition-all duration-200 transform hover:scale-105 shadow-lg"
+//               >
+//                 ✨ Create Free Account
+//               </a>
+              
+//               <a 
+//                 href="/register"
+//                 className="inline-flex items-center justify-center py-3 px-8 border-2 border-green-500 text-green-600 hover:bg-green-50 font-semibold rounded-lg transition-all duration-200 transform hover:scale-105"
+//               >
+//                 🎯 Start Free Trial
+//               </a>
+//             </div>
+//           </div>
+
+//           {/* Footer */}
+//           <div className="mt-12 text-center text-gray-500">
+//             <p>© 2025 AI Recruitment Agent - Ethical Hiring Technology</p>
+//           </div>
+
+//         </div>
+//       </div>
+//     </div>
+//   )
+// }
+
+
+import Link from "next/link";
+import { Button } from "@/components/ui/button";
+import { Brain, ArrowRight, Sparkles } from "lucide-react";
+
 export default function HomePage() {
   return (
-    <div className="min-h-screen bg-gradient-to-br from-blue-50 via-white to-indigo-50">
-      <div className="container mx-auto px-4 py-16">
-        <div className="max-w-4xl mx-auto text-center">
-          
-          {/* AI Icon */}
-          <div className="mx-auto w-20 h-20 bg-gradient-to-r from-blue-500 to-indigo-600 rounded-full flex items-center justify-center mb-8 shadow-lg animate-bounce-gentle">
-            <span className="text-3xl">🤖</span>
+    <div className="min-h-screen bg-gradient-to-br from-slate-900 to-slate-800" style={{ backgroundColor: '#0F172A' }}>
+      {/* Background Pattern */}
+      <div className="absolute inset-0 opacity-10">
+        <div 
+          className="absolute inset-0" 
+          style={{
+            backgroundImage: `url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23F59E0B' fill-opacity='0.3'%3E%3Ccircle cx='30' cy='30' r='4'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E")`
+          }}
+        ></div>
+      </div>
+      
+      <div className="relative flex min-h-screen items-center justify-center px-6">
+        <div className="max-w-4xl mx-auto text-center" style={{ color: '#F1F5F9' }}>
+          {/* Logo */}
+          <div className="flex items-center justify-center space-x-3 mb-8">
+            <div className="w-16 h-16 rounded-xl flex items-center justify-center shadow-lg" 
+                 style={{ backgroundColor: '#F59E0B' }}>
+              <Brain className="w-9 h-9 text-white" />
+            </div>
+            <h1 className="text-4xl font-bold" style={{ color: '#F59E0B' }}>
+              RecruitAI
+            </h1>
           </div>
 
           {/* Main Heading */}
-          <h1 className="text-5xl md:text-6xl font-bold text-gray-900 mb-6 animate-fadeIn">
-            AI Recruitment Agent
-          </h1>
-          
-          <p className="text-xl md:text-2xl text-gray-600 mb-8 animate-slideUp">
-            Smart, Fair, Collaborative Hiring
+          <h2 className="text-6xl font-bold leading-tight mb-6" style={{ color: '#F1F5F9' }}>
+            AI-Powered
+            <br />
+            <span style={{ color: '#F59E0B' }}>
+              Recruitment Platform
+            </span>
+          </h2>
+
+          <p className="text-xl mb-12 leading-relaxed max-w-2xl mx-auto" style={{ color: '#6B7280' }}>
+            Transform your hiring process with intelligent candidate matching, 
+            bias detection, and seamless collaboration between humans and AI.
           </p>
-          
-          <p className="text-lg text-gray-700 mb-12 max-w-2xl mx-auto">
-            Transform your recruitment with ethical AI that eliminates bias while enhancing both recruiter and candidate experience.
-          </p>
 
-          {/* Main Action Buttons */}
-          <div className="space-y-4 mb-16">
-            <a 
-              href="/register"
-              className="block w-full max-w-md mx-auto py-4 px-8 bg-gradient-to-r from-blue-600 to-indigo-600 hover:from-blue-700 hover:to-indigo-700 text-white font-semibold rounded-lg transition-all duration-200 transform hover:scale-105 shadow-lg hover:shadow-xl"
-            >
-              🚀 Create Account
-            </a>
-            
-            <a 
-              href="/register"
-              className="block w-full max-w-md mx-auto py-4 px-8 border-2 border-blue-500 text-blue-600 hover:bg-blue-50 font-semibold rounded-lg transition-all duration-200 transform hover:scale-105"
-            >
-              📝 Sign Up Now
-            </a>
-          </div>
-
-          {/* Already have account */}
-          <div className="mb-16">
-            <p className="text-gray-600 mb-4">Already have an account?</p>
-            <a 
-              href="/login"
-              className="inline-flex items-center py-3 px-6 text-blue-600 hover:text-blue-800 font-medium transition-colors border-b border-transparent hover:border-blue-600"
-            >
-              🔑 Sign In Here
-            </a>
-          </div>
-
-          {/* Key Features - Simple Icons */}
-          <div className="grid md:grid-cols-3 gap-8 mb-16">
-            <div className="bg-white rounded-xl p-6 shadow-md hover:shadow-lg transition-shadow">
-              <div className="text-4xl mb-4">⚖️</div>
-              <h3 className="text-xl font-semibold text-gray-900 mb-2">Bias-Free</h3>
-              <p className="text-gray-600">Eliminate unconscious bias in hiring decisions</p>
+          {/* Features */}
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-8 mb-12">
+            <div className="flex flex-col items-center space-y-3">
+              <Sparkles className="w-8 h-8" style={{ color: '#F59E0B' }} />
+              <span style={{ color: '#6B7280' }}>50% faster time-to-hire</span>
             </div>
-            
-            <div className="bg-white rounded-xl p-6 shadow-md hover:shadow-lg transition-shadow">
-              <div className="text-4xl mb-4">🤝</div>
-              <h3 className="text-xl font-semibold text-gray-900 mb-2">Human-AI</h3>
-              <p className="text-gray-600">AI assists, humans decide - perfect balance</p>
+            <div className="flex flex-col items-center space-y-3">
+              <Sparkles className="w-8 h-8" style={{ color: '#F59E0B' }} />
+              <span style={{ color: '#6B7280' }}>AI-powered bias detection</span>
             </div>
-            
-            <div className="bg-white rounded-xl p-6 shadow-md hover:shadow-lg transition-shadow">
-              <div className="text-4xl mb-4">📈</div>
-              <h3 className="text-xl font-semibold text-gray-900 mb-2">50% Faster</h3>
-              <p className="text-gray-600">Reduce time-to-hire significantly</p>
+            <div className="flex flex-col items-center space-y-3">
+              <Sparkles className="w-8 h-8" style={{ color: '#F59E0B' }} />
+              <span style={{ color: '#6B7280' }}>Intelligent candidate scoring</span>
             </div>
           </div>
 
-          {/* Bottom CTA */}
-          <div className="bg-white rounded-2xl p-8 shadow-xl">
-            <h2 className="text-2xl font-bold text-gray-900 mb-4">
-              Ready to Get Started?
-            </h2>
-            <p className="text-gray-600 mb-6">
-              Join thousands of companies using ethical AI for fair hiring
-            </p>
-            
-            <div className="flex flex-col sm:flex-row gap-4 justify-center">
-              <a 
-                href="/register"
-                className="inline-flex items-center justify-center py-3 px-8 bg-gradient-to-r from-green-500 to-blue-500 hover:from-green-600 hover:to-blue-600 text-white font-semibold rounded-lg transition-all duration-200 transform hover:scale-105 shadow-lg"
+          {/* CTA Buttons */}
+          <div className="flex flex-col sm:flex-row gap-4 justify-center">
+            <Link href="/login">
+              <Button 
+                className="text-white px-8 py-3 text-lg h-12 flex items-center justify-center hover:opacity-90 transition-all"
+                style={{ backgroundColor: '#F59E0B', border: 'none' }}
               >
-                ✨ Create Free Account
-              </a>
-              
-              <a 
-                href="/register"
-                className="inline-flex items-center justify-center py-3 px-8 border-2 border-green-500 text-green-600 hover:bg-green-50 font-semibold rounded-lg transition-all duration-200 transform hover:scale-105"
+                Get Started
+                <ArrowRight className="w-5 h-5 ml-2" />
+              </Button>
+            </Link>
+            <Link href="/register">
+              <Button 
+                variant="outline" 
+                className="px-8 py-3 text-lg h-12 border-2 hover:opacity-80 transition-all"
+                style={{ 
+                  borderColor: '#F59E0B', 
+                  color: '#F59E0B',
+                  backgroundColor: 'transparent'
+                }}
               >
-                🎯 Start Free Trial
-              </a>
-            </div>
+                Sign Up
+              </Button>
+            </Link>
           </div>
-
-          {/* Footer */}
-          <div className="mt-12 text-center text-gray-500">
-            <p>© 2025 AI Recruitment Agent - Ethical Hiring Technology</p>
-          </div>
-
         </div>
       </div>
     </div>
-  )
+  );
 }

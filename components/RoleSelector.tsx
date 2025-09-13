@@ -1,4 +1,4 @@
-interface Role {
+export interface Role {
     id: string
     name: string
     description: string
@@ -44,3 +44,5 @@ export function RoleSelector({ selectedRole, onRoleSelect }: RoleSelectorProps) 
         </div>
     )
 }
+
+

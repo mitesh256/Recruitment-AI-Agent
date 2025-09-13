@@ -43,24 +43,28 @@
 // app/layout.tsx
 // 
 
-import type { Metadata } from 'next'
-import './globals.css'
+// ✅ Updated - src/app/layout.tsx
+import type { Metadata } from "next";
+import "./globals.css";
+import { AuthProvider } from "@/contexts/AuthContext";
 
 export const metadata: Metadata = {
-  title: 'AI Recruitment Agent',
-  description: 'Smart, Fair, Collaborative Hiring',
-}
+  title: "RecruitAI - AI-Powered Recruitment",
+  description: "Transform your hiring process with intelligent candidate matching",
+};
 
 export default function RootLayout({
   children,
-}: {
-  children: React.ReactNode
-}) {
+}: Readonly<{
+  children: React.ReactNode;
+}>) {
   return (
     <html lang="en">
-      <body className="antialiased min-h-screen bg-gray-50 text-gray-900">
-        {children}
+      <body className="antialiased">
+        <AuthProvider>
+          {children}
+        </AuthProvider>
       </body>
     </html>
-  )
+  );
 }
